@@ -1,15 +1,5 @@
-# Hello!
-
-Welcome to my profile. I am a software developer focusing on game development. I have experience in programming, GFX, VFX, animation, 3D modeling, sound design, music production, 3D texturing, terrain design, and video editing.
-
-## Current Projects
-- **Ferocity In Silence**: An open-world, story-driven horror FPS. [Play on Roblox](https://www.roblox.com/games/9161557310/Ferocity-In-Silence)
-- **Endless Vistas**: A massive terrain exploration game covering 100 km². [Play on Roblox](https://www.roblox.com/games/72561150297547/Endless-Vistas)
-
-## Learning
-- Advanced JavaScript concepts and TypeScript.
-- Mastering music production in various genres.
-- Improving skills in game design and development.
+## Active Projects
+- **Rocket Powered Blox Cars**: A car soccer game based on Rocket League. [Play on Roblox](https://www.roblox.com/games/96406189576385/Rocket-Powered-Blox-Cars)
 
 ## Contact
 
