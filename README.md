@@ -7,7 +7,7 @@
 - Discord: [lisachandra](https://discordapp.com/users/758229030268174356)
 - Website: [lisachandra.github.io](https://lisachandra.github.io/)
 
-[![Ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/lisachandra)
+[![Ko-fi](https://shields.io/badge/ko--fi-Buy_me_a_coffee%21-ff5f5f?logo=ko-fi&style=for-the-badgeKo-fi)](https://ko-fi.com/lisachandra)
 
 ## Languages and Tools
 
