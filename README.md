@@ -1,5 +1,5 @@
 ## Active Projects
-- **Rocket Powered Blox Cars**: A car soccer game based on Rocket League. [Play on Roblox](https://www.roblox.com/games/96406189576385/Rocket-Powered-Blox-Cars)
+- [**Sandcastle**](https://github.com/lisachandra/sandcastle): Made to work with Matt Pocock's workflow, a three-phase agent issue runner (design → implement → review) with persistent worktrees, sequential issues, and integration composition
 
 ## Contact
 
